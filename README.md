@@ -44,4 +44,4 @@ daomai run --path tigr_single_instance --path tigr_single_instance/single_instan
 | `single_instance` | `acquire`, `release` | [Locking](single_instance/docs/locking.md) |
 | `single_instance` | `send`, `recv` | [Forwarding data](single_instance/docs/forwarding.md) |
 
-Full index: [single_instance/docs/README.md](single_instance/docs/README.md). Licence: [MIT](single_instance/LICENSE-MIT) or [Apache-2.0](single_instance/LICENSE-APACHE).
+Full index: [single_instance/docs/README.md](single_instance/docs/README.md). Licence: [MIT](single_instance/LICENSE-MIT) or [Apache-2.0](single_instance/LICENSE-APACHE); upstream notice in [LICENSE-UPSTREAM](single_instance/LICENSE-UPSTREAM).
