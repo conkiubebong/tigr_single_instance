@@ -10,8 +10,6 @@ Read [the platform notes](single_instance/docs/platforms.md) before relying on f
 daomai install tigr_single_instance
 ```
 
-This command currently fails: the v0.1.0 release has no downloadable package. Until it does, clone this repository (and `tigr_win32` for Windows) and point `--path` at it, as shown in [Getting started](single_instance/docs/README.md#running-a-program).
-
 ## Quick start
 
 ```tigr
