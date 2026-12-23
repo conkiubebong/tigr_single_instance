@@ -4,13 +4,29 @@
   "summary": "Keep only one instance of an app running and forward arguments to the first one: named mutex and pipe on Windows, different mechanism on Linux.",
   "domain": "system-os",
   "use_when": "Use it to prevent duplicate app launches and pass command-line args to the running instance; forwarding differs per platform.",
-  "keywords": ["single instance", "mutex", "named pipe", "singleton", "lock", "forward args", "ipc"],
-  "latest": "v0.1.0",
+  "keywords": [
+    "single instance",
+    "mutex",
+    "named pipe",
+    "singleton",
+    "lock",
+    "forward args",
+    "ipc"
+  ],
+  "latest": "v0.1.1",
   "versions": {
     "v0.1.0": {
       "url": "https://github.com/conkiubebong/tigr_single_instance/releases/download/v0.1.0/tigr_single_instance-v0.1.0.zip",
       "sha256": "49102f33549ff39fff850906fef45f6ece7f5e23790601a5da06d5a3f41769cb",
       "date": "2026-12-15",
+      "dependencies": {
+        "tigr_win32": "v0.2.0"
+      }
+    },
+    "v0.1.1": {
+      "url": "https://github.com/conkiubebong/tigr_single_instance/releases/download/v0.1.1/tigr_single_instance-v0.1.1.zip",
+      "sha256": "851c7bbe3e7e38da09996cb85982af0e130e85518d2a71b449e607bad326fd08",
+      "date": "2026-12-24",
       "dependencies": {
         "tigr_win32": "v0.2.0"
       }
